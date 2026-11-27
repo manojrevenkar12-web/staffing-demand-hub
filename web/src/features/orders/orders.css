@@ -1,0 +1,229 @@
+.page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+  padding-bottom: var(--space-5);
+  border-bottom: var(--rule-width) solid var(--rule);
+  margin-bottom: var(--space-4);
+}
+
+.page-head h1 {
+  margin: 0;
+  font-size: var(--text-hero);
+  line-height: var(--leading-tight);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-display);
+}
+
+.page-sub {
+  margin: var(--space-2) 0 0;
+  color: var(--ink-2);
+}
+
+.figures {
+  display: flex;
+  gap: var(--space-6);
+  margin: 0;
+}
+
+.figures div {
+  border-left: var(--rule-heavy) solid var(--ink);
+  padding-left: var(--space-3);
+}
+
+.figures dd {
+  margin: 0;
+  font-size: var(--text-figure);
+  line-height: var(--leading-tight);
+  font-weight: var(--weight-medium);
+}
+
+.figures .figure--signal {
+  border-color: var(--signal);
+}
+
+.figure--signal dd {
+  color: var(--signal);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.segmented {
+  display: inline-flex;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  background: var(--paper-sunk);
+  border-radius: var(--radius-md);
+}
+
+.segment {
+  position: relative;
+  border: 0;
+  background: none;
+  padding: var(--space-2) var(--space-3);
+  font: var(--weight-medium) var(--text-sm) var(--font-sans);
+  color: var(--ink-2);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+
+.segment[aria-pressed='true'] {
+  color: var(--ink);
+}
+
+.segment-pill {
+  position: absolute;
+  inset: 0;
+  background: var(--card);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-card);
+}
+
+.segment-label {
+  position: relative;
+}
+
+.select {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.select select {
+  font: var(--text-sm) var(--font-sans);
+  padding: var(--space-2) var(--space-3);
+  border: var(--rule-width) solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  color: var(--ink);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--column-min), 1fr));
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.column {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.column-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0;
+  padding-bottom: var(--space-2);
+  border-bottom: var(--rule-heavy) solid var(--ink);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+}
+
+.column-workers {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  color: var(--ink-2);
+}
+
+.shift {
+  background: var(--card);
+  border: var(--rule-width) solid var(--rule);
+  border-left: var(--rule-heavy) solid var(--ok);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  box-shadow: var(--shadow-card);
+}
+
+.shift--on_hold {
+  border-left-color: var(--hold);
+  background: var(--hatch), var(--card);
+}
+
+.shift--cancelled {
+  border-left-color: var(--rule-strong);
+  background: var(--paper);
+  box-shadow: none;
+}
+
+.shift--cancelled .shift-count,
+.shift--cancelled .shift-role {
+  color: var(--ink-3);
+  text-decoration: line-through;
+}
+
+.shift-head,
+.shift-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--ink-3);
+}
+
+.shift-time {
+  font-size: var(--text-sm);
+  color: var(--ink);
+  font-weight: var(--weight-medium);
+}
+
+.shift-source {
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  border: var(--rule-width) solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-1);
+}
+
+.shift-body {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-2) 0;
+}
+
+.shift-count {
+  font-size: var(--text-figure);
+  line-height: var(--leading-tight);
+  font-weight: var(--weight-medium);
+}
+
+.shift-role {
+  font-weight: var(--weight-bold);
+}
+
+.shift-site {
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+}
+
+.shift-fee {
+  color: var(--cancel);
+}
+
+.shift-hold {
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: var(--rule-width) dashed var(--hold);
+  font-size: var(--text-sm);
+  color: var(--hold);
+}
+
+.shift-hold p {
+  margin: 0 0 var(--space-2);
+}
+
+.shift-cancelled {
+  margin: var(--space-2) 0 0;
+  color: var(--cancel);
+}

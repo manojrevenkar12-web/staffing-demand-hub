@@ -1,0 +1,11 @@
+{
+  "_comment": "Job titles as customers' systems and emails write them, mapped to our roles. Unknown titles are held for an account manager.",
+  "picker": ["kommissionierer", "kommissioniererin", "picker", "order picker", "kommissionierung"],
+  "packer": ["lagerhelfer", "lagerhelferin", "packer", "verpacker", "packing", "warehouse helper"],
+  "forklift": ["staplerfahrer", "staplerfahrerin", "forklift", "forklift driver", "gabelstapler"],
+  "server": ["servicekraft", "servicekräfte", "kellner", "server", "service staff", "waiter"],
+  "kitchen": ["küchenhilfe", "küchenhilfen", "kitchen", "kitchen help", "spüler"],
+  "cashier": ["kassierer", "kassiererin", "kasse", "cashier"],
+  "merchandiser": ["verräumer", "warenverräumung", "merchandiser", "shelf stocking", "regalauffüllung"],
+  "event": ["eventhelfer", "event staff", "einlass", "garderobe", "event helper"]
+}

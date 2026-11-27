@@ -1,0 +1,26 @@
+{
+  "_comment": "Business rules the code reads. Changing a number here changes behaviour; nothing is hard-coded.",
+  "cutoffHours": 24,
+  "lateCancelBillableHours": 4,
+  "timesheetToleranceMinutes": 15,
+  "rateCards": {
+    "picker": 2450,
+    "packer": 2390,
+    "forklift": 2890,
+    "server": 2290,
+    "kitchen": 2350,
+    "cashier": 2250,
+    "merchandiser": 2320,
+    "event": 2290
+  },
+  "intake": {
+    "autoConfirmMinConfidence": 0.9,
+    "manualEntryMinutes": 6,
+    "reviewMinutes": 2
+  },
+  "ops": {
+    "minutesPerCorrection": 20,
+    "minutesPerDispute": 45,
+    "timesheetResolutionMinutes": 10
+  }
+}

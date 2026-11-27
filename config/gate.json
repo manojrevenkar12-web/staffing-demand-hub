@@ -1,0 +1,15 @@
+{
+  "_comment": "Release gate for the hub, pooled over the seeds of a run; must hold on dev and held-out seeds. Change only with the reason in the commit.",
+  "hub": {
+    "avoidable_errors": { "max": 0 },
+    "workers_to_cancelled_avoidable": { "max": 0 },
+    "duplicate_orders": { "max": 0 },
+    "missed_orders": { "max": 0 },
+    "underbilled_eur": { "max": 0 },
+    "invoice_disputes": { "max": 0 },
+    "emails_wrong_auto": { "max": 0 },
+    "correct_share": { "min": 0.995 },
+    "ops_hours_vs_naive": { "max": 0.4 },
+    "fee_error_share": { "max": 0.05 }
+  }
+}

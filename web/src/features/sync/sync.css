@@ -1,0 +1,126 @@
+.channels {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--channel-min), 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.channel {
+  padding: var(--space-4) var(--space-5);
+  background: var(--card);
+  border: var(--rule-width) solid var(--rule);
+  border-top: var(--rule-heavy) solid var(--ink);
+  border-radius: var(--radius-md);
+}
+
+.channel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.channel-head h2 {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.channel-last,
+.channel-total {
+  font-size: var(--text-xs);
+  color: var(--ink-3);
+}
+
+.channel-total {
+  margin: var(--space-1) 0 var(--space-3);
+}
+
+.bar {
+  display: flex;
+  gap: var(--rule-heavy);
+  height: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.bar-seg {
+  display: block;
+  flex-basis: 0;
+  min-width: var(--rule-heavy);
+  border-radius: var(--radius-sm);
+  transform-origin: left;
+}
+
+.bar-seg--created {
+  background: var(--ok);
+}
+.bar-seg--amended {
+  background: var(--ink);
+}
+.bar-seg--cancelled {
+  background: var(--cancel);
+}
+.bar-seg--unchanged {
+  background: var(--rule-strong);
+}
+.bar-seg--stale {
+  background: var(--ink-3);
+}
+.bar-seg--held {
+  background: var(--hold);
+}
+.bar-seg--rejected {
+  background: var(--signal);
+}
+
+.channel-counts {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  font-size: var(--text-sm);
+}
+
+.channel-counts div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.channel-counts dd {
+  margin: 0;
+}
+
+.channel-counts .is-zero {
+  color: var(--ink-3);
+}
+
+.dot {
+  display: inline-block;
+  width: var(--space-2);
+  height: var(--space-2);
+  border-radius: var(--radius-sm);
+  margin-right: var(--space-2);
+}
+
+.rejected h2 {
+  font-size: var(--text-lg);
+  margin: 0 0 var(--space-3);
+}
+
+.rejected table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  font-size: var(--text-sm);
+}
+
+.rejected th,
+.rejected td {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: var(--rule-width) solid var(--rule);
+  vertical-align: top;
+}
+
+.raw {
+  font-size: var(--text-xs);
+  color: var(--ink-2);
+  word-break: break-all;
+}

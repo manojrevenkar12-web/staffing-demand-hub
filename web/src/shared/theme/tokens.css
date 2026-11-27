@@ -1,0 +1,120 @@
+/*
+ * Design tokens. Every colour, size, space, radius and timing in the portal comes from here;
+ * feature styles use the variables, never raw values.
+ */
+:root {
+  /* paper and ink */
+  --paper: #f3efe6;
+  --paper-sunk: #e9e3d6;
+  --card: #fffdf8;
+  --ink: #14202e;
+  --ink-2: #4a5563;
+  --ink-3: #7d8590;
+  --rule: #d9d1c1;
+  --rule-strong: #b9ae99;
+
+  /* signals: each one means one thing */
+  --signal: #e4572e; /* the one accent: needs a person now */
+  --hold: #9a6700;
+  --hold-bg: #fbf0d3;
+  --ok: #1f6f55;
+  --ok-bg: #dcefe5;
+  --cancel: #8f2d24;
+  --cancel-bg: #f5e0da;
+  --focus: #2b59c3;
+
+  /* type */
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-md: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-figure: 2rem;
+  --text-hero: 2.75rem;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 600;
+  --leading-tight: 1.1;
+  --leading-body: 1.45;
+  --tracking-caps: 0.08em;
+  --tracking-display: -0.02em;
+
+  /* space (4 px grid) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* shape */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --rule-width: 1px;
+  --rule-heavy: 3px;
+  --hatch: repeating-linear-gradient(135deg, transparent 0 6px, color-mix(in srgb, var(--hold) 9%, transparent) 6px 8px);
+  --shadow-card: 0 1px 0 var(--rule), 0 2px 6px -4px color-mix(in srgb, var(--ink) 30%, transparent);
+
+  /* layout */
+  --rail-width: 13.5rem;
+  --column-min: 15rem;
+  --channel-min: 21rem;
+  --content-max: 90rem;
+  --skeleton-line: 0.75rem;
+
+  /* motion (mirrored in motion.ts for Framer Motion) */
+  --dur-instant: 100ms;
+  --dur-quick: 180ms;
+  --dur-standard: 280ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-move: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: var(--weight-regular) var(--text-md) / var(--leading-body) var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: var(--rule-heavy) solid var(--focus);
+  outline-offset: var(--rule-width);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.caps {
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-weight: var(--weight-medium);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-instant: 0ms;
+    --dur-quick: 0ms;
+    --dur-standard: 0ms;
+  }
+}

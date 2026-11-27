@@ -1,0 +1,21 @@
+{
+  "_comment": "The simulated marketplace. Only sim/ reads this file.",
+  "weeks": 8,
+  "customers": { "beeline": 18, "fieldglass": 10, "sftp": 10, "portal": 11, "email": 11 },
+  "ordersPerCustomerWeek": [5, 12],
+  "leadDays": [1, 10],
+  "shiftStarts": [6, 8, 14, 18, 22],
+  "shiftHours": [6, 10],
+  "headcount": [1, 20],
+  "amendRate": 0.3,
+  "secondAmendRate": 0.1,
+  "cancelRate": 0.08,
+  "lateCancelShare": 0.3,
+  "staleRateShare": 0.06,
+  "timesheetDisagreeRate": 0.08,
+  "beeline": { "duplicate": 0.05, "delayMedianMin": 2, "delaySigma": 1.6, "veryLateShare": 0.04, "veryLateHours": 5 },
+  "fieldglass": { "snapshotEveryHours": 4, "rowMissingRate": 0.02 },
+  "sftp": { "resendWithinMin": 30 },
+  "email": { "ambiguousShare": 0.12, "manualTypoRate": 0.02 },
+  "seeds": { "dev": [1, 2, 3], "heldout": [11, 12, 13, 14, 15] }
+}

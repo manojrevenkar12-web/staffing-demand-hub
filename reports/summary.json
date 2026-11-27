@@ -1,0 +1,413 @@
+{
+  "dev": {
+    "naive": {
+      "orders": 12175,
+      "workers_to_cancelled": 1783,
+      "shifts_staffed_when_cancelled": 176,
+      "missed_orders": 37,
+      "missed_workers": 346,
+      "duplicate_orders": 164,
+      "extra_workers": 1632,
+      "wrong_headcount": 38,
+      "wrong_time": 9,
+      "correct_shifts": 10966,
+      "active_shifts": 11214,
+      "fees_owed_eur": 439158,
+      "fees_billed_eur": 0,
+      "fees_unbilled_eur": 439158,
+      "fees_overbilled_eur": 0,
+      "underbilled_eur": 152028.83,
+      "invoice_disputes": 897,
+      "timesheet_holds": 0,
+      "ops_hours": 1034.7,
+      "emails_auto": 0,
+      "emails_review": 2206,
+      "emails_wrong_auto": 0,
+      "avoidable_errors": 412,
+      "workers_to_cancelled_avoidable": 1757,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "correct_share": 0.9779,
+      "correct_share_pct": 97.8,
+      "emails_auto_pct": 0,
+      "fee_error_share": 1
+    },
+    "hub": {
+      "orders": 12175,
+      "workers_to_cancelled": 28,
+      "shifts_staffed_when_cancelled": 3,
+      "missed_orders": 0,
+      "missed_workers": 0,
+      "duplicate_orders": 0,
+      "extra_workers": 0,
+      "wrong_headcount": 4,
+      "wrong_time": 8,
+      "correct_shifts": 11202,
+      "active_shifts": 11214,
+      "fees_owed_eur": 439158,
+      "fees_billed_eur": 441876.4,
+      "fees_unbilled_eur": 5497.6,
+      "fees_overbilled_eur": 8216,
+      "underbilled_eur": 0,
+      "invoice_disputes": 0,
+      "timesheet_holds": 900,
+      "ops_hours": 328.3,
+      "emails_auto": 1995,
+      "emails_review": 211,
+      "emails_wrong_auto": 0,
+      "avoidable_errors": 0,
+      "workers_to_cancelled_avoidable": 0,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "correct_share": 0.9989,
+      "correct_share_pct": 99.9,
+      "emails_auto_pct": 90.4,
+      "fee_error_share": 0.031,
+      "ops_hours_vs_naive": 0.317
+    },
+    "hub_manual_intake": {
+      "orders": 12175,
+      "workers_to_cancelled": 28,
+      "shifts_staffed_when_cancelled": 3,
+      "missed_orders": 0,
+      "missed_workers": 0,
+      "duplicate_orders": 0,
+      "extra_workers": 0,
+      "wrong_headcount": 4,
+      "wrong_time": 8,
+      "correct_shifts": 11202,
+      "active_shifts": 11214,
+      "fees_owed_eur": 439158,
+      "fees_billed_eur": 441876.4,
+      "fees_unbilled_eur": 5497.6,
+      "fees_overbilled_eur": 8216,
+      "underbilled_eur": 0,
+      "invoice_disputes": 0,
+      "timesheet_holds": 900,
+      "ops_hours": 541.9,
+      "emails_auto": 0,
+      "emails_review": 0,
+      "emails_wrong_auto": 0,
+      "avoidable_errors": 0,
+      "workers_to_cancelled_avoidable": 0,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "correct_share": 0.9989,
+      "correct_share_pct": 99.9,
+      "emails_auto_pct": 0,
+      "fee_error_share": 0.031
+    }
+  },
+  "heldout": {
+    "naive": {
+      "orders": 20524,
+      "workers_to_cancelled": 3055,
+      "shifts_staffed_when_cancelled": 291,
+      "missed_orders": 52,
+      "missed_workers": 549,
+      "duplicate_orders": 278,
+      "extra_workers": 2991,
+      "wrong_headcount": 56,
+      "wrong_time": 7,
+      "correct_shifts": 18490,
+      "active_shifts": 18881,
+      "fees_owed_eur": 783547.6,
+      "fees_billed_eur": 0,
+      "fees_unbilled_eur": 783547.6,
+      "fees_overbilled_eur": 0,
+      "underbilled_eur": 262715.71,
+      "invoice_disputes": 1555,
+      "timesheet_holds": 0,
+      "ops_hours": 1774.8,
+      "emails_auto": 0,
+      "emails_review": 3806,
+      "emails_wrong_auto": 0,
+      "avoidable_errors": 662,
+      "workers_to_cancelled_avoidable": 2991,
+      "seeds": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "correct_share": 0.9793,
+      "correct_share_pct": 97.9,
+      "emails_auto_pct": 0,
+      "fee_error_share": 1
+    },
+    "hub": {
+      "orders": 20524,
+      "workers_to_cancelled": 67,
+      "shifts_staffed_when_cancelled": 6,
+      "missed_orders": 0,
+      "missed_workers": 0,
+      "duplicate_orders": 0,
+      "extra_workers": 0,
+      "wrong_headcount": 12,
+      "wrong_time": 8,
+      "correct_shifts": 18862,
+      "active_shifts": 18881,
+      "fees_owed_eur": 783547.6,
+      "fees_billed_eur": 779865.2,
+      "fees_unbilled_eur": 10799.2,
+      "fees_overbilled_eur": 7116.8,
+      "underbilled_eur": 0,
+      "invoice_disputes": 0,
+      "timesheet_holds": 1559,
+      "ops_hours": 549.2,
+      "emails_auto": 3378,
+      "emails_review": 428,
+      "emails_wrong_auto": 0,
+      "avoidable_errors": 0,
+      "workers_to_cancelled_avoidable": 0,
+      "seeds": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "correct_share": 0.999,
+      "correct_share_pct": 99.9,
+      "emails_auto_pct": 88.8,
+      "fee_error_share": 0.023,
+      "ops_hours_vs_naive": 0.309
+    },
+    "hub_manual_intake": {
+      "orders": 20524,
+      "workers_to_cancelled": 67,
+      "shifts_staffed_when_cancelled": 6,
+      "missed_orders": 0,
+      "missed_workers": 0,
+      "duplicate_orders": 0,
+      "extra_workers": 0,
+      "wrong_headcount": 12,
+      "wrong_time": 8,
+      "correct_shifts": 18862,
+      "active_shifts": 18881,
+      "fees_owed_eur": 783547.6,
+      "fees_billed_eur": 779865.2,
+      "fees_unbilled_eur": 10799.2,
+      "fees_overbilled_eur": 7116.8,
+      "underbilled_eur": 0,
+      "invoice_disputes": 0,
+      "timesheet_holds": 1559,
+      "ops_hours": 915.4,
+      "emails_auto": 0,
+      "emails_review": 0,
+      "emails_wrong_auto": 0,
+      "avoidable_errors": 0,
+      "workers_to_cancelled_avoidable": 0,
+      "seeds": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "correct_share": 0.999,
+      "correct_share_pct": 99.9,
+      "emails_auto_pct": 0,
+      "fee_error_share": 0.023
+    }
+  },
+  "gate": {
+    "devChecks": [
+      {
+        "design": "hub",
+        "metric": "avoidable_errors",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "workers_to_cancelled_avoidable",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "duplicate_orders",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "missed_orders",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "underbilled_eur",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "invoice_disputes",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "emails_wrong_auto",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "correct_share",
+        "value": 0.9989,
+        "rule": {
+          "min": 0.995
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "ops_hours_vs_naive",
+        "value": 0.317,
+        "rule": {
+          "max": 0.4
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "fee_error_share",
+        "value": 0.031,
+        "rule": {
+          "max": 0.05
+        },
+        "ok": true
+      }
+    ],
+    "heldoutChecks": [
+      {
+        "design": "hub",
+        "metric": "avoidable_errors",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "workers_to_cancelled_avoidable",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "duplicate_orders",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "missed_orders",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "underbilled_eur",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "invoice_disputes",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "emails_wrong_auto",
+        "value": 0,
+        "rule": {
+          "max": 0
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "correct_share",
+        "value": 0.999,
+        "rule": {
+          "min": 0.995
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "ops_hours_vs_naive",
+        "value": 0.309,
+        "rule": {
+          "max": 0.4
+        },
+        "ok": true
+      },
+      {
+        "design": "hub",
+        "metric": "fee_error_share",
+        "value": 0.023,
+        "rule": {
+          "max": 0.05
+        },
+        "ok": true
+      }
+    ],
+    "dev": true,
+    "heldout": true
+  },
+  "heldoutLockVerified": true
+}
